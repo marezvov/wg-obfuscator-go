@@ -1,0 +1,13 @@
+# Local test configs & secrets
+*.conf
+*.local.*
+.env
+wgconfigs/
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.test
+*.out
+dist/
